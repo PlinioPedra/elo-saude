@@ -4,22 +4,20 @@
 
 | | Link | O que abre |
 |---|---|---|
-| 1 | **[Começar do zero](https://rafaelrmoreira-07.github.io/elo-saude/?persona=nova)** | App vazio, com o guia de boas-vindas, para cadastrar o perfil e inserir os próprios dados |
-| 2 | **[Paciente Carlos](https://rafaelrmoreira-07.github.io/elo-saude/?persona=carlos)** | App com o histórico completo do Carlos: 10 anos de exames, relógio, medidor de pressão e alertas |
-| 3 | **[Modo demo](https://rafaelrmoreira-07.github.io/elo-saude/demo/)** | Celular do paciente e computador do médico lado a lado, para apresentar no telão |
+| 1 | **[Começar do zero](https://pliniopedra.github.io/elo-saude/?persona=nova)** | App vazio, com o guia de boas-vindas, para cadastrar o perfil e inserir os próprios dados |
+| 2 | **[Paciente Carlos](https://pliniopedra.github.io/elo-saude/?persona=carlos)** | App com o histórico completo do Carlos: 10 anos de exames, relógio, medidor de pressão e alertas |
+| 3 | **[Modo demo](https://pliniopedra.github.io/elo-saude/demo/)** | Celular do paciente e computador do médico lado a lado, para apresentar no telão |
 
-> Os dados ficam salvos só no navegador. Abrir o link 1 ou 2 abre aquele perfil com os dados do início; os outros perfis ficam guardados (troca em Configurações, tocando no nome). Para continuar de onde parou, use o endereço sem `?persona=`: https://rafaelrmoreira-07.github.io/elo-saude/
+> Os dados ficam salvos só no navegador. Abrir o link 1 ou 2 abre aquele perfil com os dados do início; os outros perfis ficam guardados (troca em Configurações, tocando no nome). Para continuar de onde parou, use o endereço sem `?persona=`: https://pliniopedra.github.io/elo-saude/
 
-O site é publicado sozinho a cada push no `main` (`.github/workflows/pages.yml`). Versão da apresentação de 14/11/2026 (primeiro commit deste repositório): https://suzetemirandasilva5601-cpu.github.io/Challenge-Poli/ · reserva: https://rafaelrmoreira-07.github.io/Challenge-Poli/
+O site é publicado sozinho a cada push no `main` (`.github/workflows/pages.yml`).
 
 
-Protótipo para o desafio da Rivio (demo em 14/11/2026, Gama House). Usa IA para juntar o histórico de saúde de uma pessoa, do exame em papel de dez anos atrás aos dados dos wearables, e organizar tudo para ela e para o médico dela.
+Usa IA para juntar o histórico de saúde de uma pessoa, do exame em papel de dez anos atrás aos dados dos wearables, e organizar tudo para ela e para o médico dela.
 
-## Sobre este repositório
+## Origem
 
-O código nasceu no repositório do Matteo ([Challenge-Poli](https://github.com/suzetemirandasilva5601-cpu/Challenge-Poli)) e foi trazido para cá em 14/11/2026 com **histórico novo**: só o código do app, a documentação e o planejamento do time (`docs/planejamento/`). Arquivos que não eram do projeto ficaram de fora. Os sites publicados acima continuam saindo dos repositórios antigos até depois da apresentação.
-
-Time: Matteo (autor do código e do redesenho), Rafael e Plinio.
+O Elo Saúde nasceu no Hackathon Gama House (Desafio Rivio, apresentação em 14/11/2026), feito em colaboração com Matteo e Rafael. Hoje o projeto é mantido por Plinio Pedra.
 
 > **Todos os dados são sintéticos.** O paciente "Carlos Mendes" e os laudos em `public/exemplos/` são fictícios.
 
@@ -47,18 +45,13 @@ npm install
 npm run dev                 # http://localhost:3000
 ```
 
-Build estático: `npm run build` gera `out/`, e `npm start` serve essa pasta. Para o GitHub Pages use `npm run build:pages` (prefixo `/Challenge-Poli`).
+Build estático: `npm run build` gera `out/`, e `npm start` serve essa pasta. Para o GitHub Pages use `npm run build:pages` (prefixo `/elo-saude`).
 
 Outros comandos: `npm run lint`, `npm run typecheck`, `npm run exemplos` (regera os laudos fictícios), `npm run exemplos:dificil` (regera o laudo com carimbo usado para mostrar a revisão por confiança), `npm run icones`.
 
 ## Publicar no GitHub Pages
 
-O site é servido a partir do ramo `gh-pages`:
-
-```bash
-npm run build:pages
-# copie o conteúdo de out/ para o ramo gh-pages (inclui o arquivo .nojekyll) e faça push
-```
+A publicação é automática: cada push no `main` roda `.github/workflows/pages.yml`, que gera o site e publica em https://pliniopedra.github.io/elo-saude/. Também dá para rodar à mão em Actions › Publicar site › Run workflow.
 
 ## Documentação
 

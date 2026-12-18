@@ -11,4 +11,4 @@ id = "COLE_AQUI_O_ID_DO_KV"
 LIMITE_DIA = "120"
 LIMITE_MES = "600"
 # Site publicado e o app de iPhone (capacitor://localhost) e Android (https://localhost)
-ALLOWED_ORIGINS = "https://rafaelrmoreira-07.github.io,capacitor://localhost,https://localhost"
+ALLOWED_ORIGINS = "https://pliniopedra.github.io,capacitor://localhost,https://localhost"

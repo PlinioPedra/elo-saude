@@ -21,4 +21,4 @@ export function healthHubName(p: AppPlatform = appPlatform()): string {
 }
 
 /** Endereço público do site, usado nos links que saem do app (ex.: relatório para o médico). */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://rafaelrmoreira-07.github.io/elo-saude").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://pliniopedra.github.io/elo-saude").replace(/\/$/, "");

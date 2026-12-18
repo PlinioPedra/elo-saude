@@ -4,7 +4,7 @@ O Elo vira app sem mudar o produto: o mesmo site estático (`out/`) roda dentro 
 
 - **Apple Saúde (iPhone) e Health Connect (Android):** em Sinais e em Configurações › Aparelhos aparece "Conectar ao Apple Saúde" ou "Conectar ao Health Connect". O Elo lê os últimos 90 dias e atualiza sozinho ao abrir o app (se a última leitura tiver mais de 1 hora). Plugin: `@capgo/capacitor-health`.
 - **Arquivos (PDF, Excel, FHIR):** no app, abrem a tela de compartilhar do celular em vez de baixar.
-- **Link do relatório para o médico:** no app, aponta para o site público (`NEXT_PUBLIC_SITE_URL`, padrão `https://rafaelrmoreira-07.github.io/elo-saude`).
+- **Link do relatório para o médico:** no app, aponta para o site público (`NEXT_PUBLIC_SITE_URL`, padrão `https://pliniopedra.github.io/elo-saude`).
 
 No site nada muda: a conexão só aparece dentro do app, e a importação de arquivo continua.
 

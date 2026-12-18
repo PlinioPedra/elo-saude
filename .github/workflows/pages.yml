@@ -1,8 +1,5 @@
-# Publica o site no GitHub Pages. Só roda manualmente (Actions › Publicar site › Run workflow):
-# a publicação automática a cada push no main está desligada neste repositório,
-# que é privado e não tem o Pages ativado.
-# Endereço, se o Pages for ativado: https://pliniopedra.github.io/elo-saude/
-# Para voltar a publicar a cada push, devolva o bloco "push: branches: [main]" em "on:".
+# Publica o site no GitHub Pages a cada push no main (ou à mão: Actions › Publicar site › Run workflow).
+# Endereço: https://pliniopedra.github.io/elo-saude/
 #
 # Antes de funcionar (uma vez, pelo dono do repositório):
 #   1. Settings › Pages › Source: "GitHub Actions".
@@ -14,6 +11,8 @@
 name: Publicar site
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:

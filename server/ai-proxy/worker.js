@@ -8,7 +8,7 @@
  * Variáveis (wrangler.toml / painel da Cloudflare):
  *   GEMINI_API_KEY   segredo: `npx wrangler secret put GEMINI_API_KEY`
  *   ALLOWED_ORIGINS  origens aceitas, separadas por vírgula
- *                    ex.: https://rafaelrmoreira-07.github.io,capacitor://localhost,https://localhost
+ *                    ex.: https://pliniopedra.github.io,capacitor://localhost,https://localhost
  *
  * Uso justo (não aparece para o usuário): cada instalação do app tem um limite
  * de pedidos por dia e por mês, guardado no KV "USO". O app manda um código

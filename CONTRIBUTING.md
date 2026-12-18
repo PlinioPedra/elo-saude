@@ -5,7 +5,7 @@ Guia rápido para quem entra no grupo.
 ## 1. Pegar o código
 
 ```bash
-git clone https://github.com/rafaelrmoreira-07/elo-saude.git
+git clone https://github.com/PlinioPedra/elo-saude.git
 cd elo-saude
 npm install
 npm run dev        # http://localhost:3000
@@ -68,7 +68,7 @@ Evite trabalhar duas pessoas no mesmo arquivo ao mesmo tempo. Combine no grupo q
 ## 5. Publicar o site (GitHub Pages)
 
 ```bash
-npm run build:pages     # gera out/ com o prefixo /Challenge-Poli
+npm run build:pages     # gera out/ com o prefixo /elo-saude
 ```
 
 Copie o conteúdo de `out/` (inclusive `.nojekyll`) para a branch `gh-pages` e faça push. O Pages já está configurado para servir a branch `gh-pages` (Settings → Pages).
